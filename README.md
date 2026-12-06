@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @Shubham Pandey
-- 👀 I’m interested in Frontend Development and Data Analysis 
+- 👋 Hi, I’m @Shubham Pandey 
 - 📫 How to reach me pandeyxvii@gmail.com
 
 <!---
